@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=aac3d3&text=Gavin%20Ostler&reversal=false&fontColor=FFFFFF&fontAlign=32" alt="header"/>
+<img src="hanabi-banner.png" alt="Gavin Ostler" width="100%"/>
 
 <h3 align="left">About Me</h3>
 
